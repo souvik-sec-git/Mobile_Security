@@ -14,4 +14,8 @@ Android OS is divided into 6 layers:
     
 11. System Apps
 
+
+<p align="center">
+  <img src="" width="1000" height="300"/>
+
 ###
